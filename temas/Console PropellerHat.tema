@@ -1,0 +1,118 @@
+{
+  "tipo": "tema-midi-score-recording-session",
+  "version": 1,
+  "nombre": "Console PropellerHat",
+  "zonas": {
+    "paletas": {
+      "tono": 38,
+      "saturacion": 100,
+      "brillo": -27,
+      "contraste": 24
+    },
+    "mezclador": {
+      "tono": 24,
+      "saturacion": 20,
+      "brillo": -47,
+      "contraste": -25
+    },
+    "menu": {
+      "tono": 24,
+      "saturacion": 100,
+      "brillo": -47,
+      "contraste": -6
+    },
+    "barra": {
+      "tono": 191,
+      "saturacion": 100,
+      "brillo": -71,
+      "contraste": -22
+    },
+    "regla": {
+      "tono": 37,
+      "saturacion": 73,
+      "brillo": -10,
+      "contraste": -14
+    },
+    "ventanas": {
+      "tono": 38,
+      "saturacion": 100,
+      "brillo": -27,
+      "contraste": 24
+    }
+  },
+  "enlazadas": [
+    "barra"
+  ],
+  "grupos": {
+    "paletas": 2,
+    "mezclador": 3,
+    "barra": 1,
+    "ventanas": 2
+  },
+  "forma": {
+    "relieve": true,
+    "redondeo": 43,
+    "brillo": 21,
+    "dureza": 81,
+    "sombra": 200,
+    "volumen": 200,
+    "tipoVolumen": 3,
+    "tipoBrillo": 0,
+    "puntoTamano": 166,
+    "puntoAnclaje": 0,
+    "puntoH": -24,
+    "puntoV": -38,
+    "bordeGrosor": 260,
+    "bordeOpacidad": 100,
+    "bordeDegradado": 100,
+    "textura": "papel",
+    "texturaCantidad": 3,
+    "texturaInvertida": true
+  },
+  "iconos": {
+    "estilo": "lineas",
+    "color": "#FFFFFF",
+    "texto": false
+  },
+  "pistasConColor": {
+    "mezclador": {
+      "saturacion": 94,
+      "brillo": 55,
+      "contraste": 63,
+      "brilloDelTema": true,
+      "contrasteDelTema": true
+    },
+    "partitura": {
+      "saturacion": 200,
+      "brillo": -10,
+      "contraste": 6
+    }
+  },
+  "fondoVentana": "#5F6C72",
+  "papel": "#F4F4F2",
+  "texturaPapel": "ninguna",
+  "texturaPapelCantidad": 30,
+  "texturaPapelInvertida": false,
+  "acentos": {
+    "seleccion": "#000080",
+    "activo": "#00E0E8"
+  },
+  "partitura": {
+    "pentagrama": "#505050",
+    "notas": "#000000",
+    "texto": "#000000"
+  },
+  "disposicion": {
+    "paletaFlotante": false,
+    "mezcladorVisible": true,
+    "mezcladorEncogido": false,
+    "barraEncogida": false,
+    "aparato": "ordenador",
+    "tamanos": {
+      "barra": 1.0,
+      "mezclador": 1.21,
+      "paleta": 0.909090909090909,
+      "partitura": 0.826446280991735
+    }
+  }
+}
