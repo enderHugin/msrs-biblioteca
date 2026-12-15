@@ -64,9 +64,9 @@
     "puntoAnclaje": 0,
     "puntoH": -24,
     "puntoV": -38,
-    "bordeGrosor": 208,
+    "bordeGrosor": 210,
     "bordeOpacidad": 76,
-    "bordeDegradado": 0,
+    "bordeDegradado": 100,
     "textura": "ninguna",
     "texturaCantidad": 50,
     "texturaInvertida": false
@@ -112,8 +112,8 @@
     "aparato": "ordenador",
     "tamanos": {
       "barra": 1.0,
-      "mezclador": 1.21,
-      "paleta": 0.909090909090909,
+      "mezclador": 1.0,
+      "paleta": 1.0,
       "partitura": 0.826446280991735
     }
   }
