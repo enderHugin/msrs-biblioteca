@@ -1,0 +1,112 @@
+{
+  "tipo": "tema-midi-score-recording-session",
+  "version": 1,
+  "nombre": "Console Forest",
+  "zonas": {
+    "paletas": {
+      "tono": 51,
+      "saturacion": 58,
+      "brillo": -6,
+      "contraste": -27
+    },
+    "mezclador": {
+      "tono": 66,
+      "saturacion": 24,
+      "brillo": -67,
+      "contraste": -27
+    },
+    "menu": {
+      "tono": 81,
+      "saturacion": 42,
+      "brillo": -67,
+      "contraste": -27
+    },
+    "barra": {
+      "tono": 73,
+      "saturacion": 66,
+      "brillo": -67,
+      "contraste": -27
+    },
+    "regla": {
+      "tono": 44,
+      "saturacion": 76,
+      "brillo": 10,
+      "contraste": -47
+    },
+    "ventanas": {
+      "tono": 51,
+      "saturacion": 90,
+      "brillo": -6,
+      "contraste": -27
+    }
+  },
+  "enlazadas": [],
+  "grupos": {
+  },
+  "forma": {
+    "relieve": true,
+    "redondeo": 71,
+    "brillo": 45,
+    "dureza": 66,
+    "sombra": 123,
+    "volumen": 177,
+    "tipoVolumen": 3,
+    "tipoBrillo": 2,
+    "puntoTamano": 140,
+    "puntoAnclaje": 0,
+    "puntoH": -27,
+    "puntoV": -29,
+    "bordeGrosor": 280,
+    "bordeOpacidad": 97,
+    "bordeDegradado": 100,
+    "textura": "papel",
+    "texturaCantidad": 8,
+    "texturaInvertida": true
+  },
+  "iconos": {
+    "estilo": "lineas",
+    "color": "#FFFFFF",
+    "texto": false
+  },
+  "pistasConColor": {
+    "mezclador": {
+      "saturacion": 94,
+      "brillo": 55,
+      "contraste": 63,
+      "brilloDelTema": true,
+      "contrasteDelTema": true
+    },
+    "partitura": {
+      "saturacion": 200,
+      "brillo": -10,
+      "contraste": 6
+    }
+  },
+  "fondoVentana": "#5F6C72",
+  "papel": "#F4F4F2",
+  "texturaPapel": "ninguna",
+  "texturaPapelCantidad": 30,
+  "texturaPapelInvertida": false,
+  "acentos": {
+    "seleccion": "#000080",
+    "activo": "#00E0E8"
+  },
+  "partitura": {
+    "pentagrama": "#505050",
+    "notas": "#000000",
+    "texto": "#000000"
+  },
+  "disposicion": {
+    "paletaFlotante": false,
+    "mezcladorVisible": true,
+    "mezcladorEncogido": false,
+    "barraEncogida": false,
+    "aparato": "ordenador",
+    "tamanos": {
+      "barra": 1.0,
+      "mezclador": 1.21,
+      "paleta": 0.909090909090909,
+      "partitura": 0.826446280991735
+    }
+  }
+}
