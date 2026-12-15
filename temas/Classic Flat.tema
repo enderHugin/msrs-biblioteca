@@ -56,7 +56,9 @@
   },
   "forma": {
     "relieve": false,
-    "redondeo": 54,
+    "contadorTono": 134,
+    "contadorInvertido": false,
+    "redondeo": 0,
     "brillo": 60,
     "dureza": 100,
     "sombra": 140,
@@ -106,11 +108,11 @@
     "texto": "#000000"
   },
   "disposicion": {
-    "paletaFlotante": true,
+    "paletaFlotante": false,
     "mezcladorVisible": true,
     "mezcladorEncogido": false,
     "barraEncogida": false,
-    "aparato": "ordenador",
+    "aparato": "tableta",
     "tamanos": {
       "barra": 1.0,
       "mezclador": 1.0,
