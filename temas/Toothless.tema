@@ -1,0 +1,121 @@
+{
+  "tipo": "tema-midi-score-recording-session",
+  "version": 1,
+  "nombre": "Toothless",
+  "zonas": {
+    "paletas": {
+      "tono": 216,
+      "saturacion": 4,
+      "brillo": -91,
+      "contraste": 10
+    },
+    "mezclador": {
+      "tono": 216,
+      "saturacion": 4,
+      "brillo": -91,
+      "contraste": 10
+    },
+    "menu": {
+      "tono": 60,
+      "saturacion": 80,
+      "brillo": -73,
+      "contraste": -6
+    },
+    "barra": {
+      "tono": 216,
+      "saturacion": 4,
+      "brillo": -91,
+      "contraste": 10
+    },
+    "regla": {
+      "tono": 37,
+      "saturacion": 53,
+      "brillo": 52,
+      "contraste": 100
+    },
+    "ventanas": {
+      "tono": 144,
+      "saturacion": 80,
+      "brillo": -87,
+      "contraste": 10
+    }
+  },
+  "enlazadas": [
+    "paletas",
+    "mezclador",
+    "barra"
+  ],
+  "grupos": {
+    "paletas": 1,
+    "mezclador": 1,
+    "menu": 3,
+    "barra": 1,
+    "ventanas": 2
+  },
+  "forma": {
+    "relieve": true,
+    "redondeo": 43,
+    "brillo": 16,
+    "dureza": 0,
+    "sombra": 200,
+    "volumen": 200,
+    "tipoVolumen": 3,
+    "tipoBrillo": 2,
+    "puntoTamano": 138,
+    "puntoAnclaje": 0,
+    "puntoH": -14,
+    "puntoV": -43,
+    "bordeGrosor": 340,
+    "bordeOpacidad": 55,
+    "bordeDegradado": 100,
+    "textura": "ninguna",
+    "texturaCantidad": 50,
+    "texturaInvertida": false
+  },
+  "iconos": {
+    "estilo": "planos",
+    "color": "#FFFFFF",
+    "texto": false
+  },
+  "pistasConColor": {
+    "mezclador": {
+      "saturacion": 90,
+      "brillo": 55,
+      "contraste": 63,
+      "brilloDelTema": true,
+      "contrasteDelTema": true
+    },
+    "partitura": {
+      "saturacion": 200,
+      "brillo": -10,
+      "contraste": 6
+    }
+  },
+  "fondoVentana": "#5F6C72",
+  "papel": "#F4F4F2",
+  "texturaPapel": "ninguna",
+  "texturaPapelCantidad": 30,
+  "texturaPapelInvertida": false,
+  "acentos": {
+    "seleccion": "#000080",
+    "activo": "#00E0E8"
+  },
+  "partitura": {
+    "pentagrama": "#505050",
+    "notas": "#000000",
+    "texto": "#000000"
+  },
+  "disposicion": {
+    "paletaFlotante": false,
+    "mezcladorVisible": true,
+    "mezcladorEncogido": false,
+    "barraEncogida": false,
+    "aparato": "ordenador",
+    "tamanos": {
+      "barra": 1.0,
+      "mezclador": 1.21,
+      "paleta": 0.909090909090909,
+      "partitura": 0.826446280991735
+    }
+  }
+}
