@@ -1,0 +1,116 @@
+{
+  "tipo": "tema-midi-score-recording-session",
+  "version": 1,
+  "nombre": "Wooden_Piano",
+  "zonas": {
+    "paletas": {
+      "tono": 13,
+      "saturacion": 80,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "mezclador": {
+      "tono": 13,
+      "saturacion": 80,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "menu": {
+      "tono": 13,
+      "saturacion": 80,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "barra": {
+      "tono": 13,
+      "saturacion": 80,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "regla": {
+      "tono": 13,
+      "saturacion": 80,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "ventanas": {
+      "tono": 13,
+      "saturacion": 80,
+      "brillo": -87,
+      "contraste": -12
+    }
+  },
+  "enlazadas": [],
+  "grupos": {
+    "paletas": 3,
+    "mezclador": 3,
+    "menu": 3,
+    "barra": 3,
+    "regla": 3,
+    "ventanas": 3
+  },
+  "forma": {
+    "relieve": true,
+    "redondeo": 0,
+    "brillo": 55,
+    "dureza": 100,
+    "sombra": 200,
+    "volumen": 49,
+    "tipoVolumen": 3,
+    "tipoBrillo": 1,
+    "puntoTamano": 192,
+    "puntoAnclaje": 0,
+    "puntoH": -71,
+    "puntoV": -66,
+    "bordeGrosor": 130,
+    "bordeOpacidad": 21,
+    "bordeDegradado": 19,
+    "textura": "madera",
+    "texturaCantidad": 11,
+    "texturaInvertida": false
+  },
+  "iconos": {
+    "estilo": "lineas",
+    "color": "#FFFFFF",
+    "texto": false
+  },
+  "pistasConColor": {
+    "mezclador": {
+      "saturacion": 94,
+      "brillo": 55,
+      "contraste": 63
+    },
+    "partitura": {
+      "saturacion": 200,
+      "brillo": -10,
+      "contraste": 6
+    }
+  },
+  "fondoVentana": "#5F6C72",
+  "papel": "#F4F4F2",
+  "texturaPapel": "ninguna",
+  "texturaPapelCantidad": 30,
+  "texturaPapelInvertida": false,
+  "acentos": {
+    "seleccion": "#000080",
+    "activo": "#00E0E8"
+  },
+  "partitura": {
+    "pentagrama": "#505050",
+    "notas": "#000000",
+    "texto": "#000000"
+  },
+  "disposicion": {
+    "paletaFlotante": false,
+    "mezcladorVisible": true,
+    "mezcladorEncogido": false,
+    "barraEncogida": false,
+    "aparato": "ordenador",
+    "tamanos": {
+      "barra": 1.0,
+      "mezclador": 1.21,
+      "paleta": 0.909090909090909,
+      "partitura": 0.826446280991735
+    }
+  }
+}
