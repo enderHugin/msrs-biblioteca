@@ -1,0 +1,108 @@
+{
+  "tipo": "tema-midi-score-recording-session",
+  "version": 1,
+  "nombre": "Classic_Default II",
+  "zonas": {
+    "paletas": {
+      "tono": 228,
+      "saturacion": 10,
+      "brillo": 14,
+      "contraste": 0
+    },
+    "mezclador": {
+      "tono": 228,
+      "saturacion": 10,
+      "brillo": 14,
+      "contraste": 0
+    },
+    "menu": {
+      "tono": 228,
+      "saturacion": 10,
+      "brillo": 14,
+      "contraste": 0
+    },
+    "barra": {
+      "tono": 228,
+      "saturacion": 10,
+      "brillo": 14,
+      "contraste": 0
+    },
+    "regla": {
+      "tono": 37,
+      "saturacion": 53,
+      "brillo": 52,
+      "contraste": 100
+    },
+    "ventanas": {
+      "tono": 228,
+      "saturacion": 10,
+      "brillo": 14,
+      "contraste": 0
+    }
+  },
+  "enlazadas": [
+    "paletas",
+    "mezclador",
+    "menu",
+    "barra",
+    "ventanas"
+  ],
+  "grupos": {
+    "paletas": 1,
+    "mezclador": 1,
+    "menu": 1,
+    "barra": 1,
+    "ventanas": 1
+  },
+  "forma": {
+    "relieve": true,
+    "redondeo": 54,
+    "brillo": 60,
+    "dureza": 100,
+    "sombra": 140,
+    "volumen": 0,
+    "tipoVolumen": 0,
+    "tipoBrillo": 3,
+    "puntoTamano": 100,
+    "puntoAnclaje": 0,
+    "puntoH": 0,
+    "puntoV": 0,
+    "bordeGrosor": 100,
+    "bordeOpacidad": 0,
+    "bordeDegradado": 0,
+    "textura": "ninguna",
+    "texturaCantidad": 50,
+    "texturaInvertida": false
+  },
+  "iconos": {
+    "estilo": "clasicos",
+    "color": "#293B3E",
+    "texto": false
+  },
+  "pistasConColor": {
+    "mezclador": {
+      "saturacion": 94,
+      "brillo": 55,
+      "contraste": 63
+    },
+    "partitura": {
+      "saturacion": 200,
+      "brillo": -10,
+      "contraste": 6
+    }
+  },
+  "fondoVentana": "#5F6C72",
+  "papel": "#F4F4F2",
+  "texturaPapel": "ninguna",
+  "texturaPapelCantidad": 30,
+  "texturaPapelInvertida": false,
+  "acentos": {
+    "seleccion": "#000080",
+    "activo": "#00E0E8"
+  },
+  "partitura": {
+    "pentagrama": "#505050",
+    "notas": "#000000",
+    "texto": "#000000"
+  }
+}
