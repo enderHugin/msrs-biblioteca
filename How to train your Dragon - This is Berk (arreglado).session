@@ -2,17 +2,10 @@
 
 <MIDIScoreRecordingSession version="1" tempo="120.0" timeSigNum="4" timeSigDen="4" keyFifths="0"
                            ppq="480">
-  <Track id="1" name="Flute (Classic)" clef="2" channel="1" volume="0.6349606513977051"
+  <Track id="1" name="Flute (Classic)" clef="2" channel="1" volume="0.3100000023841858"
          pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="73"
          bank="0" gsBank="1">
-    <Instrument>
-      <PLUGIN name="Muestras" descriptiveName="Instrumento de muestras (sonidos grabados)"
-              format="Interno" category="Instrument" manufacturer="MIDI Score Recording Session"
-              version="" file="ss:muestras" uniqueId="4d534d50" isInstrument="1"
-              fileTime="0" infoUpdateTime="0" numInputs="0" numOutputs="2"
-              isShell="0" hasARAExtension="0" uid="4d534d50"/>
-      <State>935.MMkTS0RSUUzTTIUPS0RLTN...vSS0U1bzIWXyAhag0VY8HhHfbVXo4VOhDiKvHBHgQGcgM1Z8HBLt.CLx.CLv.CLv.SNzjSNzjCLyHBHjU1XgkWOh.iKvHBHyU2bzEVZt0iHw3BLh.hbkwVYgMWY8HBLtHSMh.hYgQVYOUGc8HBLt.iHfrVY4MWOhzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLrzRLh.hauQWYy0iHvvRLrHCKyvBMrTCK1vxMrfCK4vRLvvRLwvRLxvRLyvRLzvRL0vRL1vRL2vRL3vRL4vhLvvhLwvhLxvhLyvhLzvhL0vhL1vhL2vhL3vhL4vxLvvxLwvxLxvxLyvxLzvxL0vxL1vxL2vxL3vxL4vBMvvBMwvBMxvBMyvBMzvBM0vBM1vBM2vBM3vBM4vRMvvRMwvRMxvRMyvRMzvRM0vRM1vRM2vRM3vRM4vhMvvhMwvhMxvhMyvhMzvhM0vhM1vhM2vhM3vhM4vxMvvxMwvxMxvxMyvxMzvxM0vxM1vxM2vxM3vxM4vBNvvBNwvBNxvBNyvBNzvBN0vBN1vBN2vBN3vBN4vRNvvRNwvRNxvRNyvRNzvRN0vRN1vRN2vRN3vRN4vRLv.CKw.SLrDCLxvRLvLCKw.CMrDCL0vRLvXCKw.yMrDCL3vRLvjCKwDCLrDSLwvRLwHCKwDyLrDSLzvRLwTCKwDiMrDSL2vRLwfCKwDSNrDiLvvRLxDCKwHiLrDiLyvRLxPCKwHSMrDiL1vRLxbiHu3C</State>
-    </Instrument>
+    <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="27840" l="85" p="77" v="31"/>
     <N s="27840" l="120" p="80" v="31"/>
     <N s="27880" l="680" p="79" v="31"/>
@@ -2510,7 +2503,7 @@
     <ClefChange measure="81" staff="0" clef="0"/>
     <ClefChange measure="99" staff="0" clef="3"/>
   </Track>
-  <Track id="2489" name="Pizzicato" clef="0" channel="2" volume="0.6349606513977051"
+  <Track id="2489" name="Pizzicato" clef="0" channel="2" volume="0.6800000071525574"
          pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="45"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
@@ -2717,7 +2710,7 @@
     <N s="80688" l="240" p="82" v="37"/>
     <ClefChange measure="0" staff="0" clef="3"/>
   </Track>
-  <Track id="2691" name="Koto" clef="0" channel="3" volume="0.6349606513977051"
+  <Track id="2691" name="Koto" clef="0" channel="3" volume="0.3100000023841858"
          pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="107"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
@@ -2761,8 +2754,8 @@
     <N s="38404" l="1440" p="89" v="31"/>
     <ClefChange measure="0" staff="0" clef="3"/>
   </Track>
-  <Track id="2730" name="Grand Piano (Classic)" clef="2" channel="4" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="0"
+  <Track id="2730" name="Grand Piano (Classic)" clef="2" channel="4" volume="0.449999988079071"
+         pan="-0.015625" mute="0" solo="1" reverb="40" chorus="0" program="57"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="1920" l="960" p="57" v="31"/>
@@ -7777,8 +7770,8 @@
     <ClefChange measure="98" staff="1" clef="8"/>
     <ClefChange measure="102" staff="1" clef="1"/>
   </Track>
-  <Track id="7734" name="Trombone (Classic)" clef="1" channel="5" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="57"
+  <Track id="7734" name="Trombone (Classic)" clef="1" channel="5" volume="0.4300000071525574"
+         pan="-0.015625" mute="0" solo="1" reverb="40" chorus="0" program="57"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="0" l="1920" p="41" v="31"/>
@@ -8425,8 +8418,8 @@
     <N s="196359" l="1440" p="59" v="19"/>
   </Track>
   <Track id="8377" name="Church Organ (Classic)" clef="1" channel="6"
-         volume="0.6349606513977051" pan="-0.015625" mute="0" solo="0"
-         reverb="40" chorus="0" program="19" bank="0" gsBank="1">
+         volume="0.8299999833106995" pan="-0.015625" mute="0" solo="1"
+         reverb="40" chorus="0" program="70" bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="0" l="1920" p="29" v="51"/>
     <N s="1920" l="3840" p="29" v="51"/>
@@ -8796,8 +8789,8 @@
     <ClefChange measure="42" staff="0" clef="8"/>
     <ClefChange measure="51" staff="0" clef="1"/>
   </Track>
-  <Track id="8743" name="Harpsichord" clef="1" channel="7" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="6"
+  <Track id="8743" name="Harpsichord" clef="1" channel="10" volume="1.200000047683716"
+         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="48"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="44480" l="79" p="41" v="44"/>
@@ -9638,9 +9631,9 @@
     <N s="193949" l="240" p="39" v="37"/>
     <N s="194189" l="240" p="39" v="37"/>
   </Track>
-  <Track id="9581" name="Elec. Piano (Classic)" clef="1" channel="8" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="4"
-         bank="0" gsBank="1">
+  <Track id="9581" name="Elec. Piano (Classic)" clef="1" channel="10"
+         volume="0.6349606513977051" pan="-0.015625" mute="0" solo="0"
+         reverb="40" chorus="0" program="48" bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="48480" l="480" p="49" v="37"/>
     <N s="50400" l="480" p="49" v="37"/>
@@ -9706,8 +9699,8 @@
     <N s="193920" l="480" p="49" v="31"/>
     <N s="196800" l="480" p="49" v="19"/>
   </Track>
-  <Track id="9645" name="Steel Drums" clef="1" channel="9" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="114"
+  <Track id="9645" name="Steel Drums" clef="1" channel="10" volume="0.5699999928474426"
+         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="48"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="104160" l="55" p="45" v="19"/>
@@ -9776,8 +9769,8 @@
     <N s="107925" l="75" p="45" v="31"/>
     <N s="108000" l="960" p="45" v="44"/>
   </Track>
-  <Track id="9711" name="Synth Bass (Classic)" clef="1" channel="11" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="38"
+  <Track id="9711" name="Synth Bass (Classic)" clef="1" channel="10" volume="1.080000042915344"
+         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="48"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="13440" l="720" p="36" v="19"/>
@@ -10578,8 +10571,8 @@
     <N s="197561" l="120" p="38" v="31"/>
     <N s="197722" l="120" p="38" v="31"/>
   </Track>
-  <Track id="10509" name="Vibraphone" clef="0" channel="12" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="11"
+  <Track id="10509" name="Vibraphone" clef="0" channel="12" volume="1.200000047683716"
+         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="46"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="27840" l="720" p="60" v="31"/>
@@ -10619,9 +10612,9 @@
     <N s="37950" l="960" p="61" v="31"/>
     <N s="37985" l="840" p="65" v="31"/>
   </Track>
-  <Track id="10546" name="Smooth Synth (Classic)" clef="2" channel="13"
-         volume="0.6349606513977051" pan="-0.015625" mute="0" solo="0"
-         reverb="40" chorus="0" program="90" bank="0" gsBank="1">
+  <Track id="10546" name="Smooth Synth (Classic)" clef="2" channel="11"
+         volume="1.200000047683716" pan="-0.015625" mute="0" solo="0"
+         reverb="40" chorus="0" program="44" bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="16320" l="720" p="65" v="31"/>
     <N s="16320" l="720" p="68" v="31"/>
@@ -10971,8 +10964,8 @@
     <N s="170334" l="120" p="41" v="26"/>
     <N s="170359" l="120" p="40" v="26"/>
   </Track>
-  <Track id="10894" name="Violin (Classic)" clef="0" channel="14" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="40"
+  <Track id="10894" name="Violin (Classic)" clef="0" channel="14" volume="0.5400000214576721"
+         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="48"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="16320" l="720" p="60" v="31"/>
@@ -12539,8 +12532,8 @@
     <ClefChange measure="86" staff="0" clef="3"/>
     <ClefChange measure="88" staff="0" clef="0"/>
   </Track>
-  <Track id="12450" name="Cello (Classic)" clef="2" channel="15" volume="0.6349606513977051"
-         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="42"
+  <Track id="12450" name="Cello (Classic)" clef="2" channel="15" volume="0.8799999952316284"
+         pan="-0.015625" mute="0" solo="0" reverb="40" chorus="0" program="43"
          bank="0" gsBank="1">
     <Synth>{&quot;tipo&quot;: &quot;sonido-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;General MIDI (seg&#250;n la pista)&quot;, &quot;generalMidi&quot;: true, &quot;brillo&quot;: 0.5, &quot;hueco&quot;: 0.0, &quot;desafinacion&quot;: 2.5, &quot;fmRelacion&quot;: 1.0, &quot;fmProfundidad&quot;: 0.0, &quot;fmCaida&quot;: 0.5, &quot;ataque&quot;: 0.002000000094995, &quot;caida&quot;: 2.599999904632568, &quot;sostenido&quot;: 0.0, &quot;relajacion&quot;: 0.300000011920929, &quot;segunAltura&quot;: 0.800000011920929, &quot;volumen&quot;: 0.699999988079071, &quot;velocidad&quot;: 0.800000011920929, &quot;vibrato&quot;: 0.0, &quot;vibratoVelocidad&quot;: 5.5, &quot;vibratoRetardo&quot;: 0.300000011920929, &quot;filtro&quot;: 3.5, &quot;filtroEnvolvente&quot;: 18.0, &quot;filtroCaida&quot;: 0.600000023841858, &quot;filtroVelocidad&quot;: 1.0, &quot;ruido&quot;: 0.200000002980232, &quot;ruidoCaida&quot;: 0.014999999664724, &quot;golpe&quot;: 0.550000011920929, &quot;entrada&quot;: 0.0, &quot;estereo&quot;: 0.699999988079071}</Synth>
     <N s="16560" l="240" p="53" v="31"/>
@@ -13446,6 +13439,6 @@
     <N s="196856" l="480" p="55" v="31"/>
     <N s="196856" l="480" p="55" v="31"/>
   </Track>
-  <Theme>{&quot;tipo&quot;: &quot;tema-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;Toothless&quot;, &quot;zonas&quot;: {&quot;paletas&quot;: {&quot;tono&quot;: 216, &quot;saturacion&quot;: 4, &quot;brillo&quot;: -91, &quot;contraste&quot;: 10}, &quot;mezclador&quot;: {&quot;tono&quot;: 216, &quot;saturacion&quot;: 4, &quot;brillo&quot;: -91, &quot;contraste&quot;: 10}, &quot;menu&quot;: {&quot;tono&quot;: 0, &quot;saturacion&quot;: 80, &quot;brillo&quot;: -61, &quot;contraste&quot;: -6}, &quot;barra&quot;: {&quot;tono&quot;: 216, &quot;saturacion&quot;: 4, &quot;brillo&quot;: -91, &quot;contraste&quot;: 10}, &quot;regla&quot;: {&quot;tono&quot;: 37, &quot;saturacion&quot;: 53, &quot;brillo&quot;: 52, &quot;contraste&quot;: 100}, &quot;ventanas&quot;: {&quot;tono&quot;: 144, &quot;saturacion&quot;: 80, &quot;brillo&quot;: -87, &quot;contraste&quot;: 10}}, &quot;enlazadas&quot;: [&quot;paletas&quot;, &quot;mezclador&quot;, &quot;barra&quot;], &quot;grupos&quot;: {&quot;paletas&quot;: 1, &quot;mezclador&quot;: 1, &quot;menu&quot;: 3, &quot;barra&quot;: 1, &quot;ventanas&quot;: 2}, &quot;forma&quot;: {&quot;relieve&quot;: true, &quot;contadorTono&quot;: 134, &quot;contadorInvertido&quot;: false, &quot;redondeo&quot;: 43, &quot;brillo&quot;: 16, &quot;dureza&quot;: 0, &quot;sombra&quot;: 200, &quot;volumen&quot;: 200, &quot;tipoVolumen&quot;: 3, &quot;tipoBrillo&quot;: 2, &quot;puntoTamano&quot;: 138, &quot;puntoAnclaje&quot;: 0, &quot;puntoH&quot;: -14, &quot;puntoV&quot;: -43, &quot;bordeGrosor&quot;: 340, &quot;bordeOpacidad&quot;: 55, &quot;bordeDegradado&quot;: 100, &quot;textura&quot;: &quot;ninguna&quot;, &quot;texturaCantidad&quot;: 50, &quot;texturaInvertida&quot;: false}, &quot;iconos&quot;: {&quot;estilo&quot;: &quot;rellenos&quot;, &quot;color&quot;: &quot;#64A342&quot;, &quot;texto&quot;: false}, &quot;pistasConColor&quot;: {&quot;mezclador&quot;: {&quot;saturacion&quot;: 90, &quot;brillo&quot;: 55, &quot;contraste&quot;: 63, &quot;brilloDelTema&quot;: true, &quot;contrasteDelTema&quot;: true}, &quot;partitura&quot;: {&quot;saturacion&quot;: 200, &quot;brillo&quot;: -10, &quot;contraste&quot;: 6}}, &quot;fondoVentana&quot;: &quot;#5F6C72&quot;, &quot;papel&quot;: &quot;#F4F4F2&quot;, &quot;texturaPapel&quot;: &quot;ninguna&quot;, &quot;texturaPapelCantidad&quot;: 30, &quot;texturaPapelInvertida&quot;: false, &quot;acentos&quot;: {&quot;seleccion&quot;: &quot;#000080&quot;, &quot;activo&quot;: &quot;#00E0E8&quot;}, &quot;partitura&quot;: {&quot;pentagrama&quot;: &quot;#505050&quot;, &quot;notas&quot;: &quot;#000000&quot;, &quot;texto&quot;: &quot;#000000&quot;}, &quot;disposicion&quot;: {&quot;paletaFlotante&quot;: false, &quot;mezcladorVisible&quot;: true, &quot;mezcladorEncogido&quot;: false, &quot;barraEncogida&quot;: false, &quot;aparato&quot;: &quot;ordenador&quot;, &quot;tamanos&quot;: {&quot;barra&quot;: 1.0, &quot;mezclador&quot;: 1.21, &quot;paleta&quot;: 0.909090909090909, &quot;partitura&quot;: 0.751314800901577}}}</Theme>
-  <Layout>{&quot;paletaFlotante&quot;: false, &quot;mezcladorVisible&quot;: true, &quot;mezcladorEncogido&quot;: false, &quot;barraEncogida&quot;: false, &quot;aparato&quot;: &quot;tableta&quot;, &quot;tamanos&quot;: {&quot;barra&quot;: 2.0, &quot;mezclador&quot;: 1.652892561983471, &quot;paleta&quot;: 1.24184264611831, &quot;partitura&quot;: 1.878287002253944}}</Layout>
+  <Theme>{&quot;tipo&quot;: &quot;tema-midi-score-recording-session&quot;, &quot;version&quot;: 1, &quot;nombre&quot;: &quot;Toothless&quot;, &quot;zonas&quot;: {&quot;paletas&quot;: {&quot;tono&quot;: 216, &quot;saturacion&quot;: 4, &quot;brillo&quot;: -91, &quot;contraste&quot;: 10}, &quot;mezclador&quot;: {&quot;tono&quot;: 216, &quot;saturacion&quot;: 4, &quot;brillo&quot;: -91, &quot;contraste&quot;: 10}, &quot;menu&quot;: {&quot;tono&quot;: 0, &quot;saturacion&quot;: 80, &quot;brillo&quot;: -61, &quot;contraste&quot;: -6}, &quot;barra&quot;: {&quot;tono&quot;: 216, &quot;saturacion&quot;: 4, &quot;brillo&quot;: -91, &quot;contraste&quot;: 10}, &quot;regla&quot;: {&quot;tono&quot;: 37, &quot;saturacion&quot;: 53, &quot;brillo&quot;: 52, &quot;contraste&quot;: 100}, &quot;ventanas&quot;: {&quot;tono&quot;: 144, &quot;saturacion&quot;: 80, &quot;brillo&quot;: -87, &quot;contraste&quot;: 10}}, &quot;enlazadas&quot;: [&quot;paletas&quot;, &quot;mezclador&quot;, &quot;barra&quot;], &quot;grupos&quot;: {&quot;paletas&quot;: 1, &quot;mezclador&quot;: 1, &quot;menu&quot;: 3, &quot;barra&quot;: 1, &quot;ventanas&quot;: 2}, &quot;forma&quot;: {&quot;relieve&quot;: true, &quot;contadorTono&quot;: 108, &quot;contadorInvertido&quot;: true, &quot;redondeo&quot;: 43, &quot;brillo&quot;: 16, &quot;dureza&quot;: 0, &quot;sombra&quot;: 200, &quot;volumen&quot;: 200, &quot;tipoVolumen&quot;: 3, &quot;tipoBrillo&quot;: 2, &quot;puntoTamano&quot;: 138, &quot;puntoAnclaje&quot;: 0, &quot;puntoH&quot;: -14, &quot;puntoV&quot;: -43, &quot;bordeGrosor&quot;: 340, &quot;bordeOpacidad&quot;: 55, &quot;bordeDegradado&quot;: 100, &quot;textura&quot;: &quot;ninguna&quot;, &quot;texturaCantidad&quot;: 50, &quot;texturaInvertida&quot;: false}, &quot;iconos&quot;: {&quot;estilo&quot;: &quot;rellenos&quot;, &quot;color&quot;: &quot;#64A342&quot;, &quot;texto&quot;: false}, &quot;pistasConColor&quot;: {&quot;mezclador&quot;: {&quot;saturacion&quot;: 90, &quot;brillo&quot;: 55, &quot;contraste&quot;: 63, &quot;brilloDelTema&quot;: true, &quot;contrasteDelTema&quot;: true}, &quot;partitura&quot;: {&quot;saturacion&quot;: 200, &quot;brillo&quot;: -10, &quot;contraste&quot;: 6}}, &quot;fondoVentana&quot;: &quot;#5F6C72&quot;, &quot;papel&quot;: &quot;#F4F4F2&quot;, &quot;texturaPapel&quot;: &quot;ninguna&quot;, &quot;texturaPapelCantidad&quot;: 30, &quot;texturaPapelInvertida&quot;: false, &quot;acentos&quot;: {&quot;seleccion&quot;: &quot;#000080&quot;, &quot;activo&quot;: &quot;#00E0E8&quot;}, &quot;partitura&quot;: {&quot;pentagrama&quot;: &quot;#505050&quot;, &quot;notas&quot;: &quot;#000000&quot;, &quot;texto&quot;: &quot;#000000&quot;}, &quot;disposicion&quot;: {&quot;paletaFlotante&quot;: false, &quot;mezcladorVisible&quot;: true, &quot;mezcladorEncogido&quot;: false, &quot;barraEncogida&quot;: false, &quot;aparato&quot;: &quot;ordenador&quot;, &quot;tamanos&quot;: {&quot;barra&quot;: 1.0, &quot;mezclador&quot;: 1.21, &quot;paleta&quot;: 0.909090909090909, &quot;partitura&quot;: 0.826446280991735}}}</Theme>
+  <Layout>{&quot;paletaFlotante&quot;: false, &quot;mezcladorVisible&quot;: true, &quot;mezcladorEncogido&quot;: false, &quot;barraEncogida&quot;: false, &quot;aparato&quot;: &quot;ordenador&quot;, &quot;tamanos&quot;: {&quot;barra&quot;: 1.0, &quot;mezclador&quot;: 1.21, &quot;paleta&quot;: 0.909090909090909, &quot;partitura&quot;: 0.826446280991735}}</Layout>
 </MIDIScoreRecordingSession>
