@@ -16,9 +16,9 @@
       "contraste": 10
     },
     "menu": {
-      "tono": 60,
+      "tono": 0,
       "saturacion": 80,
-      "brillo": -73,
+      "brillo": -61,
       "contraste": -6
     },
     "barra": {
@@ -35,8 +35,8 @@
     },
     "ventanas": {
       "tono": 144,
-      "saturacion": 30,
-      "brillo": -93,
+      "saturacion": 80,
+      "brillo": -87,
       "contraste": 10
     }
   },
@@ -54,7 +54,7 @@
   },
   "forma": {
     "relieve": true,
-    "contadorTono": 0,
+    "contadorTono": 108,
     "contadorInvertido": true,
     "redondeo": 43,
     "brillo": 16,
@@ -75,8 +75,8 @@
     "texturaInvertida": false
   },
   "iconos": {
-    "estilo": "planos",
-    "color": "#FFFFFF",
+    "estilo": "rellenos",
+    "color": "#64A342",
     "texto": false
   },
   "pistasConColor": {
@@ -112,12 +112,12 @@
     "mezcladorVisible": true,
     "mezcladorEncogido": false,
     "barraEncogida": false,
-    "aparato": "tableta",
+    "aparato": "ordenador",
     "tamanos": {
       "barra": 1.0,
-      "mezclador": 1.0,
-      "paleta": 1.0,
-      "partitura": 1.0
+      "mezclador": 1.21,
+      "paleta": 0.909090909090909,
+      "partitura": 0.826446280991735
     }
   }
 }
