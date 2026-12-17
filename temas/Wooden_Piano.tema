@@ -5,38 +5,38 @@
   "zonas": {
     "paletas": {
       "tono": 13,
-      "saturacion": 80,
-      "brillo": -87,
+      "saturacion": 36,
+      "brillo": -94,
       "contraste": -12
     },
     "mezclador": {
       "tono": 13,
-      "saturacion": 80,
-      "brillo": -87,
+      "saturacion": 36,
+      "brillo": -94,
       "contraste": -12
     },
     "menu": {
       "tono": 13,
-      "saturacion": 80,
-      "brillo": -87,
+      "saturacion": 36,
+      "brillo": -94,
       "contraste": -12
     },
     "barra": {
       "tono": 13,
-      "saturacion": 80,
-      "brillo": -87,
+      "saturacion": 36,
+      "brillo": -94,
       "contraste": -12
     },
     "regla": {
       "tono": 13,
-      "saturacion": 80,
-      "brillo": -87,
+      "saturacion": 36,
+      "brillo": -94,
       "contraste": -12
     },
     "ventanas": {
       "tono": 13,
-      "saturacion": 80,
-      "brillo": -87,
+      "saturacion": 36,
+      "brillo": -94,
       "contraste": -12
     }
   },
@@ -51,8 +51,10 @@
   },
   "forma": {
     "relieve": true,
+    "contadorTono": 31,
+    "contadorInvertido": false,
     "redondeo": 0,
-    "brillo": 55,
+    "brillo": 46,
     "dureza": 100,
     "sombra": 200,
     "volumen": 49,
@@ -62,12 +64,18 @@
     "puntoAnclaje": 0,
     "puntoH": -71,
     "puntoV": -66,
-    "bordeGrosor": 130,
-    "bordeOpacidad": 21,
-    "bordeDegradado": 19,
-    "textura": "madera",
-    "texturaCantidad": 11,
-    "texturaInvertida": false
+    "bordeGrosor": 110,
+    "bordeOpacidad": 47,
+    "bordeDegradado": 96,
+    "textura": "raiz",
+    "texturaCantidad": 58,
+    "texturaInvertida": true,
+    "texturaZoom": 353,
+    "texturaDegradado": {
+      "desde": "#DB7C00",
+      "hasta": "#000000",
+      "direccion": 4
+    }
   },
   "iconos": {
     "estilo": "lineas",
@@ -76,9 +84,11 @@
   },
   "pistasConColor": {
     "mezclador": {
-      "saturacion": 94,
+      "saturacion": 157,
       "brillo": 55,
-      "contraste": 63
+      "contraste": 63,
+      "brilloDelTema": true,
+      "contrasteDelTema": true
     },
     "partitura": {
       "saturacion": 200,
@@ -86,19 +96,27 @@
       "contraste": 6
     }
   },
-  "fondoVentana": "#5F6C72",
-  "papel": "#F4F4F2",
-  "texturaPapel": "ninguna",
-  "texturaPapelCantidad": 30,
-  "texturaPapelInvertida": false,
+  "fondoVentana": "#665731",
+  "papel": "#0E0905",
+  "texturaPapel": "roble",
+  "texturaPapelCantidad": 13,
+  "texturaPapelInvertida": true,
+  "texturaPapelZoom": 146,
+  "texturaPapelDegradado": {
+    "desde": "#FFD300",
+    "hasta": "#000000",
+    "direccion": 4
+  },
   "acentos": {
-    "seleccion": "#000080",
+    "seleccion": "#041877",
     "activo": "#00E0E8"
   },
   "partitura": {
-    "pentagrama": "#505050",
-    "notas": "#000000",
-    "texto": "#000000"
+    "pentagrama": "#513C14",
+    "notas": "#B3A573",
+    "suena": "#FFFFFF",
+    "reproduccion": "#522F31",
+    "texto": "#533636"
   },
   "disposicion": {
     "paletaFlotante": false,
