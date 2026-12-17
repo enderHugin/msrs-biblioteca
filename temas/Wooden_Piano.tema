@@ -112,8 +112,8 @@
     "activo": "#00E0E8"
   },
   "partitura": {
-    "pentagrama": "#513C14",
-    "notas": "#B3A573",
+    "pentagrama": "#382A10",
+    "notas": "#8F8256",
     "suena": "#FFFFFF",
     "reproduccion": "#522F31",
     "texto": "#533636"
