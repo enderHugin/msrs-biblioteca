@@ -1,0 +1,137 @@
+{
+  "tipo": "tema-midi-score-recording-session",
+  "version": 1,
+  "nombre": "Toothless VI",
+  "zonas": {
+    "paletas": {
+      "tono": 216,
+      "saturacion": 4,
+      "brillo": -95,
+      "contraste": 66
+    },
+    "mezclador": {
+      "tono": 216,
+      "saturacion": 4,
+      "brillo": -95,
+      "contraste": 66
+    },
+    "menu": {
+      "tono": 0,
+      "saturacion": 80,
+      "brillo": -61,
+      "contraste": -6
+    },
+    "barra": {
+      "tono": 216,
+      "saturacion": 4,
+      "brillo": -95,
+      "contraste": 66
+    },
+    "regla": {
+      "tono": 0,
+      "saturacion": 53,
+      "brillo": -73,
+      "contraste": 100
+    },
+    "ventanas": {
+      "tono": 0,
+      "saturacion": 80,
+      "brillo": -93,
+      "contraste": 10
+    }
+  },
+  "enlazadas": [
+    "paletas",
+    "mezclador",
+    "barra"
+  ],
+  "grupos": {
+    "paletas": 1,
+    "mezclador": 1,
+    "menu": 3,
+    "barra": 1,
+    "ventanas": 2
+  },
+  "forma": {
+    "relieve": true,
+    "contadorTono": 108,
+    "contadorInvertido": false,
+    "redondeo": 64,
+    "brillo": 15,
+    "dureza": 44,
+    "sombra": 116,
+    "volumen": 166,
+    "tipoVolumen": 3,
+    "tipoBrillo": 1,
+    "puntoTamano": 151,
+    "puntoAnclaje": 0,
+    "puntoH": 0,
+    "puntoV": -71,
+    "bordeGrosor": 340,
+    "bordeOpacidad": 12,
+    "bordeDegradado": 89,
+    "textura": "arena",
+    "texturaCantidad": 91,
+    "texturaInvertida": false,
+    "texturaZoom": 32,
+    "texturaDegradado": {
+      "desde": "#000000",
+      "hasta": "#56FFC7",
+      "direccion": 2
+    }
+  },
+  "iconos": {
+    "estilo": "rellenos",
+    "color": "#34642C",
+    "texto": false
+  },
+  "pistasConColor": {
+    "mezclador": {
+      "saturacion": 90,
+      "brillo": 55,
+      "contraste": 63,
+      "brilloDelTema": true,
+      "contrasteDelTema": true
+    },
+    "partitura": {
+      "saturacion": 200,
+      "brillo": -10,
+      "contraste": 6
+    }
+  },
+  "fondoVentana": "#000000",
+  "papel": "#101010",
+  "texturaPapel": "grano",
+  "texturaPapelCantidad": 37,
+  "texturaPapelInvertida": false,
+  "texturaPapelZoom": 91,
+  "texturaPapelDegradado": {
+    "desde": "#00FFB1",
+    "hasta": "#000000",
+    "direccion": 4
+  },
+  "acentos": {
+    "seleccion": "#FF150A",
+    "activo": "#1FE800"
+  },
+  "partitura": {
+    "pentagrama": "#4E4040",
+    "notas": "#FF4A4A",
+    "suena": "#BFFF00",
+    "reproduccion": "#67812A",
+    "texto": "#FF0000"
+  },
+  "disposicion": {
+    "paletaFlotante": false,
+    "mezcladorVisible": true,
+    "mezcladorEncogido": false,
+    "barraEncogida": false,
+    "aparato": "ordenador",
+    "tamanos": {
+      "barra": 1.0,
+      "mezclador": 1.0,
+      "paleta": 1.0,
+      "partitura": 0.6
+    }
+  }
+}
