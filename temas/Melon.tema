@@ -4,14 +4,14 @@
   "nombre": "Melon",
   "zonas": {
     "paletas": {
-      "tono": 51,
+      "tono": 49,
       "saturacion": 90,
-      "brillo": -2,
-      "contraste": -27
+      "brillo": -9,
+      "contraste": 36
     },
     "mezclador": {
       "tono": 66,
-      "saturacion": 33,
+      "saturacion": 21,
       "brillo": -39,
       "contraste": -18
     },
