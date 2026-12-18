@@ -4,39 +4,39 @@
   "nombre": "Wooden_Piano",
   "zonas": {
     "paletas": {
-      "tono": 13,
-      "saturacion": 36,
-      "brillo": -94,
+      "tono": 12,
+      "saturacion": 30,
+      "brillo": -80,
       "contraste": -12
     },
     "mezclador": {
-      "tono": 13,
-      "saturacion": 36,
-      "brillo": -94,
+      "tono": 12,
+      "saturacion": 30,
+      "brillo": -80,
       "contraste": -12
     },
     "menu": {
-      "tono": 13,
-      "saturacion": 36,
-      "brillo": -94,
+      "tono": 12,
+      "saturacion": 30,
+      "brillo": -80,
       "contraste": -12
     },
     "barra": {
-      "tono": 13,
-      "saturacion": 36,
-      "brillo": -94,
+      "tono": 12,
+      "saturacion": 30,
+      "brillo": -80,
       "contraste": -12
     },
     "regla": {
-      "tono": 13,
-      "saturacion": 36,
-      "brillo": -94,
+      "tono": 12,
+      "saturacion": 30,
+      "brillo": -80,
       "contraste": -12
     },
     "ventanas": {
-      "tono": 13,
-      "saturacion": 36,
-      "brillo": -94,
+      "tono": 12,
+      "saturacion": 30,
+      "brillo": -80,
       "contraste": -12
     }
   },
@@ -97,7 +97,7 @@
     }
   },
   "fondoVentana": "#120F0B",
-  "papel": "#0E0905",
+  "papel": "#291C11",
   "texturaPapel": "roble",
   "texturaPapelCantidad": 13,
   "texturaPapelInvertida": true,
@@ -123,12 +123,12 @@
     "mezcladorVisible": true,
     "mezcladorEncogido": false,
     "barraEncogida": false,
-    "aparato": "ordenador",
+    "aparato": "tableta",
     "tamanos": {
       "barra": 1.0,
-      "mezclador": 1.21,
-      "paleta": 0.909090909090909,
-      "partitura": 0.826446280991735
+      "mezclador": 1.0,
+      "paleta": 1.0,
+      "partitura": 1.948717100000002
     }
   }
 }
