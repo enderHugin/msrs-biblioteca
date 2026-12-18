@@ -1,0 +1,132 @@
+{
+  "tipo": "tema-midi-score-recording-session",
+  "version": 1,
+  "nombre": "Wooden_Piano III",
+  "zonas": {
+    "paletas": {
+      "tono": 13,
+      "saturacion": 60,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "mezclador": {
+      "tono": 13,
+      "saturacion": 60,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "menu": {
+      "tono": 13,
+      "saturacion": 60,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "barra": {
+      "tono": 13,
+      "saturacion": 60,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "regla": {
+      "tono": 13,
+      "saturacion": 60,
+      "brillo": -87,
+      "contraste": -12
+    },
+    "ventanas": {
+      "tono": 13,
+      "saturacion": 60,
+      "brillo": -87,
+      "contraste": -12
+    }
+  },
+  "enlazadas": [],
+  "grupos": {
+    "paletas": 3,
+    "mezclador": 3,
+    "menu": 3,
+    "barra": 3,
+    "regla": 3,
+    "ventanas": 3
+  },
+  "forma": {
+    "relieve": true,
+    "contadorTono": 18,
+    "contadorInvertido": false,
+    "redondeo": 0,
+    "brillo": 46,
+    "dureza": 100,
+    "sombra": 200,
+    "volumen": 49,
+    "tipoVolumen": 3,
+    "tipoBrillo": 1,
+    "puntoTamano": 192,
+    "puntoAnclaje": 0,
+    "puntoH": -71,
+    "puntoV": -66,
+    "bordeGrosor": 110,
+    "bordeOpacidad": 47,
+    "bordeDegradado": 96,
+    "textura": "arce-atigrado",
+    "texturaCantidad": 16,
+    "texturaInvertida": false,
+    "texturaZoom": 100,
+    "texturaDegradado": {
+      "desde": "#FFFFFF",
+      "hasta": "#FFFFFF",
+      "direccion": 0
+    }
+  },
+  "iconos": {
+    "estilo": "lineas",
+    "color": "#FFFFFF",
+    "texto": false
+  },
+  "pistasConColor": {
+    "mezclador": {
+      "saturacion": 94,
+      "brillo": 55,
+      "contraste": 63
+    },
+    "partitura": {
+      "saturacion": 200,
+      "brillo": -10,
+      "contraste": 6
+    }
+  },
+  "fondoVentana": "#150E0D",
+  "papel": "#3A2715",
+  "texturaPapel": "ebano",
+  "texturaPapelCantidad": 35,
+  "texturaPapelInvertida": false,
+  "texturaPapelZoom": 202,
+  "texturaPapelDegradado": {
+    "desde": "#FFFFFF",
+    "hasta": "#000000",
+    "direccion": 4
+  },
+  "acentos": {
+    "seleccion": "#000080",
+    "activo": "#315455"
+  },
+  "partitura": {
+    "pentagrama": "#7D6868",
+    "notas": "#160909",
+    "suena": "#FFFFFF",
+    "reproduccion": "#97222A",
+    "texto": "#8B4D38"
+  },
+  "disposicion": {
+    "paletaFlotante": false,
+    "mezcladorVisible": true,
+    "mezcladorEncogido": false,
+    "barraEncogida": false,
+    "aparato": "ordenador",
+    "tamanos": {
+      "barra": 1.0,
+      "mezclador": 1.0,
+      "paleta": 1.0,
+      "partitura": 0.826446280991735
+    }
+  }
+}
