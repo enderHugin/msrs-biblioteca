@@ -71,18 +71,18 @@
     "bordeOpacidad": 12,
     "bordeDegradado": 89,
     "textura": "arena",
-    "texturaCantidad": 91,
+    "texturaCantidad": 61,
     "texturaInvertida": false,
     "texturaZoom": 32,
     "texturaDegradado": {
-      "desde": "#000000",
-      "hasta": "#56FFC7",
-      "direccion": 2
+      "desde": "#FD0000",
+      "hasta": "#00FFAA",
+      "direccion": 4
     }
   },
   "iconos": {
-    "estilo": "rellenos",
-    "color": "#34642C",
+    "estilo": "gruesos",
+    "color": "#921515",
     "texto": false
   },
   "pistasConColor": {
