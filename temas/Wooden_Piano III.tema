@@ -38,6 +38,26 @@
       "saturacion": 60,
       "brillo": -87,
       "contraste": -12
+    },
+    "campos": {
+      "tono": 13,
+      "saturacion": 29,
+      "brillo": -91,
+      "contraste": 28
+    },
+    "dinamicasEfecto": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
+    },
+    "dinamicasLeidas": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
     }
   },
   "enlazadas": [],
@@ -126,7 +146,7 @@
       "barra": 1.0,
       "mezclador": 1.0,
       "paleta": 1.0,
-      "partitura": 0.826446280991735
+      "partitura": 0.6
     }
   }
 }
