@@ -5,39 +5,59 @@
   "zonas": {
     "paletas": {
       "tono": 12,
-      "saturacion": 30,
-      "brillo": -80,
-      "contraste": -12
+      "saturacion": 34,
+      "brillo": -73,
+      "contraste": -19
     },
     "mezclador": {
       "tono": 12,
-      "saturacion": 30,
-      "brillo": -80,
-      "contraste": -12
+      "saturacion": 34,
+      "brillo": -73,
+      "contraste": -19
     },
     "menu": {
       "tono": 12,
-      "saturacion": 30,
-      "brillo": -80,
-      "contraste": -12
+      "saturacion": 34,
+      "brillo": -73,
+      "contraste": -19
     },
     "barra": {
       "tono": 12,
-      "saturacion": 30,
-      "brillo": -80,
-      "contraste": -12
+      "saturacion": 34,
+      "brillo": -73,
+      "contraste": -19
     },
     "regla": {
       "tono": 12,
-      "saturacion": 30,
-      "brillo": -80,
-      "contraste": -12
+      "saturacion": 34,
+      "brillo": -73,
+      "contraste": -19
     },
     "ventanas": {
       "tono": 12,
-      "saturacion": 30,
-      "brillo": -80,
-      "contraste": -12
+      "saturacion": 34,
+      "brillo": -73,
+      "contraste": -19
+    },
+    "campos": {
+      "tono": 13,
+      "saturacion": 32,
+      "brillo": -84,
+      "contraste": 0
+    },
+    "dinamicasEfecto": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
+    },
+    "dinamicasLeidas": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
     }
   },
   "enlazadas": [],
@@ -123,12 +143,12 @@
     "mezcladorVisible": true,
     "mezcladorEncogido": false,
     "barraEncogida": false,
-    "aparato": "tableta",
+    "aparato": "ordenador",
     "tamanos": {
       "barra": 1.0,
-      "mezclador": 1.0,
-      "paleta": 1.0,
-      "partitura": 1.948717100000002
+      "mezclador": 1.21,
+      "paleta": 0.909090909090909,
+      "partitura": 0.826446280991735
     }
   }
 }
