@@ -35,9 +35,29 @@
     },
     "ventanas": {
       "tono": 0,
-      "saturacion": 80,
-      "brillo": -93,
+      "saturacion": 100,
+      "brillo": -86,
       "contraste": 10
+    },
+    "campos": {
+      "tono": 0,
+      "saturacion": 28,
+      "brillo": -93,
+      "contraste": -100
+    },
+    "dinamicasEfecto": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
+    },
+    "dinamicasLeidas": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
     }
   },
   "enlazadas": [
@@ -71,18 +91,18 @@
     "bordeOpacidad": 12,
     "bordeDegradado": 89,
     "textura": "arena",
-    "texturaCantidad": 61,
+    "texturaCantidad": 91,
     "texturaInvertida": false,
     "texturaZoom": 32,
     "texturaDegradado": {
-      "desde": "#FD0000",
-      "hasta": "#00FFAA",
-      "direccion": 4
+      "desde": "#000000",
+      "hasta": "#56FFC7",
+      "direccion": 2
     }
   },
   "iconos": {
-    "estilo": "gruesos",
-    "color": "#921515",
+    "estilo": "rellenos",
+    "color": "#34642C",
     "texto": false
   },
   "pistasConColor": {
