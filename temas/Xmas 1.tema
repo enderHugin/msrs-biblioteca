@@ -1,0 +1,165 @@
+{
+  "tipo": "tema-midi-score-recording-session",
+  "version": 1,
+  "nombre": "Xmas 1",
+  "zonas": {
+    "paletas": {
+      "tono": 132,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56
+    },
+    "mezclador": {
+      "tono": 0,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56
+    },
+    "menu": {
+      "tono": 0,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56
+    },
+    "barra": {
+      "tono": 132,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56
+    },
+    "regla": {
+      "tono": 132,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56
+    },
+    "ventanas": {
+      "tono": 132,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56
+    },
+    "campos": {
+      "tono": 132,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56
+    },
+    "dinamicasEfecto": {
+      "tono": 132,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56,
+      "grosor": 100
+    },
+    "dinamicasLeidas": {
+      "tono": 132,
+      "saturacion": 100,
+      "brillo": -80,
+      "contraste": -56,
+      "grosor": 100
+    }
+  },
+  "enlazadas": [
+    "paletas",
+    "barra",
+    "regla",
+    "ventanas",
+    "campos",
+    "dinamicasEfecto",
+    "dinamicasLeidas"
+  ],
+  "grupos": {
+    "paletas": 1,
+    "mezclador": 2,
+    "menu": 2,
+    "barra": 1,
+    "regla": 1,
+    "ventanas": 1,
+    "campos": 1,
+    "dinamicasEfecto": 1,
+    "dinamicasLeidas": 1
+  },
+  "forma": {
+    "relieve": true,
+    "contadorTono": 134,
+    "contadorInvertido": false,
+    "redondeo": 43,
+    "brillo": 26,
+    "dureza": 64,
+    "sombra": 200,
+    "volumen": 146,
+    "tipoVolumen": 1,
+    "tipoBrillo": 2,
+    "puntoTamano": 276,
+    "puntoAnclaje": 0,
+    "puntoH": -24,
+    "puntoV": -43,
+    "bordeGrosor": 600,
+    "bordeOpacidad": 61,
+    "bordeDegradado": 100,
+    "textura": "papel-reciclado",
+    "texturaCantidad": 100,
+    "texturaInvertida": false,
+    "texturaZoom": 327,
+    "texturaDegradado": {
+      "desde": "#FFCD00",
+      "hasta": "#FF0000",
+      "direccion": 4
+    }
+  },
+  "iconos": {
+    "estilo": "lineas",
+    "color": "#FF0000",
+    "texto": false
+  },
+  "pistasConColor": {
+    "mezclador": {
+      "saturacion": 94,
+      "brillo": 55,
+      "contraste": 63,
+      "brilloDelTema": true,
+      "contrasteDelTema": true
+    },
+    "partitura": {
+      "saturacion": 200,
+      "brillo": -10,
+      "contraste": 6
+    }
+  },
+  "fondoVentana": "#5F6C72",
+  "papel": "#F4F4F2",
+  "texturaPapel": "ninguna",
+  "texturaPapelCantidad": 30,
+  "texturaPapelInvertida": false,
+  "texturaPapelZoom": 100,
+  "texturaPapelDegradado": {
+    "desde": "#FFFFFF",
+    "hasta": "#FFFFFF",
+    "direccion": 0
+  },
+  "acentos": {
+    "seleccion": "#000080",
+    "activo": "#00E0E8"
+  },
+  "partitura": {
+    "pentagrama": "#505050",
+    "notas": "#000000",
+    "suena": "#D3202C",
+    "reproduccion": "#D3202C",
+    "texto": "#000000"
+  },
+  "disposicion": {
+    "paletaFlotante": true,
+    "mezcladorVisible": true,
+    "mezcladorEncogido": false,
+    "barraEncogida": false,
+    "aparato": "tableta",
+    "tamanos": {
+      "barra": 1.0,
+      "mezclador": 1.0,
+      "paleta": 1.0,
+      "partitura": 1.948717100000002
+    }
+  }
+}
