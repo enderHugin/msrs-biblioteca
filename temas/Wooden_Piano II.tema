@@ -38,6 +38,26 @@
       "saturacion": 60,
       "brillo": -87,
       "contraste": -12
+    },
+    "campos": {
+      "tono": 13,
+      "saturacion": 27,
+      "brillo": -38,
+      "contraste": -100
+    },
+    "dinamicasEfecto": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
+    },
+    "dinamicasLeidas": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
     }
   },
   "enlazadas": [],
