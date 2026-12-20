@@ -4,7 +4,7 @@
   "nombre": "Xmas 3",
   "zonas": {
     "paletas": {
-      "tono": 132,
+      "tono": 110,
       "saturacion": 100,
       "brillo": -80,
       "contraste": -25
@@ -22,38 +22,38 @@
       "contraste": -56
     },
     "barra": {
-      "tono": 132,
+      "tono": 110,
       "saturacion": 100,
       "brillo": -80,
       "contraste": -25
     },
     "regla": {
-      "tono": 132,
+      "tono": 110,
       "saturacion": 100,
       "brillo": -80,
       "contraste": -25
     },
     "ventanas": {
-      "tono": 132,
+      "tono": 110,
       "saturacion": 100,
       "brillo": -80,
       "contraste": -25
     },
     "campos": {
-      "tono": 132,
+      "tono": 110,
       "saturacion": 100,
       "brillo": -80,
       "contraste": -25
     },
     "dinamicasEfecto": {
-      "tono": 132,
+      "tono": 110,
       "saturacion": 100,
       "brillo": -80,
       "contraste": -25,
       "grosor": 100
     },
     "dinamicasLeidas": {
-      "tono": 132,
+      "tono": 110,
       "saturacion": 100,
       "brillo": -80,
       "contraste": -25,
@@ -163,9 +163,9 @@
     "aparato": "ordenador",
     "tamanos": {
       "barra": 1.0,
-      "mezclador": 1.0,
+      "mezclador": 1.1,
       "paleta": 1.0,
-      "partitura": 0.6
+      "partitura": 1.0629366
     }
   }
 }
