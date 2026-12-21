@@ -1,29 +1,29 @@
 {
   "tipo": "tema-midi-score-recording-session",
   "version": 1,
-  "nombre": "Classic_Noise",
+  "nombre": "Classic_Noise4",
   "zonas": {
     "paletas": {
-      "tono": 0,
-      "saturacion": 100,
+      "tono": 190,
+      "saturacion": 47,
       "brillo": -80,
       "contraste": 2
     },
     "mezclador": {
-      "tono": 0,
-      "saturacion": 100,
+      "tono": 190,
+      "saturacion": 47,
       "brillo": -80,
       "contraste": 2
     },
     "menu": {
-      "tono": 0,
-      "saturacion": 100,
+      "tono": 190,
+      "saturacion": 47,
       "brillo": -80,
       "contraste": 2
     },
     "barra": {
-      "tono": 0,
-      "saturacion": 100,
+      "tono": 190,
+      "saturacion": 47,
       "brillo": -80,
       "contraste": 2
     },
@@ -34,10 +34,30 @@
       "contraste": 100
     },
     "ventanas": {
-      "tono": 0,
-      "saturacion": 100,
+      "tono": 190,
+      "saturacion": 47,
       "brillo": -80,
       "contraste": 2
+    },
+    "campos": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0
+    },
+    "dinamicasEfecto": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
+    },
+    "dinamicasLeidas": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
     }
   },
   "enlazadas": [
@@ -74,7 +94,13 @@
     "bordeDegradado": 19,
     "textura": "grano",
     "texturaCantidad": 12,
-    "texturaInvertida": false
+    "texturaInvertida": false,
+    "texturaZoom": 100,
+    "texturaDegradado": {
+      "desde": "#FFFFFF",
+      "hasta": "#FFFFFF",
+      "direccion": 0
+    }
   },
   "iconos": {
     "estilo": "rellenos",
@@ -98,26 +124,35 @@
   "texturaPapel": "ninguna",
   "texturaPapelCantidad": 30,
   "texturaPapelInvertida": false,
+  "texturaPapelZoom": 100,
+  "texturaPapelDegradado": {
+    "desde": "#FFFFFF",
+    "hasta": "#FFFFFF",
+    "direccion": 0
+  },
   "acentos": {
     "seleccion": "#000080",
-    "activo": "#00E0E8"
+    "activo": "#00E0E8",
+    "candado": "#FFB300"
   },
   "partitura": {
     "pentagrama": "#505050",
     "notas": "#000000",
+    "suena": "#D3202C",
+    "reproduccion": "#D3202C",
     "texto": "#000000"
   },
   "disposicion": {
-    "paletaFlotante": true,
+    "paletaFlotante": false,
     "mezcladorVisible": true,
     "mezcladorEncogido": false,
     "barraEncogida": false,
-    "aparato": "ordenador",
+    "aparato": "tableta",
     "tamanos": {
       "barra": 1.0,
       "mezclador": 1.0,
-      "paleta": 1.0,
-      "partitura": 1.0
+      "paleta": 0.826446280991735,
+      "partitura": 0.6
     }
   }
 }
