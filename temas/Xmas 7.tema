@@ -162,8 +162,8 @@
     "candado": "#FFB300"
   },
   "partitura": {
-    "pentagrama": "#052B00",
-    "notas": "#760D0D",
+    "pentagrama": "#164010",
+    "notas": "#A3A3A3",
     "suena": "#FF3C00",
     "reproduccion": "#5200FF",
     "texto": "#15B601"
