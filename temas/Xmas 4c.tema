@@ -4,56 +4,56 @@
   "nombre": "Xmas 4c",
   "zonas": {
     "paletas": {
-      "tono": 93,
+      "tono": 0,
       "saturacion": 100,
       "brillo": -82,
       "contraste": 100
     },
     "mezclador": {
-      "tono": 0,
+      "tono": 93,
       "saturacion": 100,
       "brillo": -75,
       "contraste": 3
     },
     "menu": {
-      "tono": 0,
+      "tono": 93,
       "saturacion": 100,
       "brillo": -75,
       "contraste": 3
     },
     "barra": {
-      "tono": 93,
+      "tono": 0,
       "saturacion": 100,
       "brillo": -82,
       "contraste": 100
     },
     "regla": {
-      "tono": 93,
+      "tono": 0,
       "saturacion": 100,
       "brillo": -82,
       "contraste": 100
     },
     "ventanas": {
-      "tono": 93,
+      "tono": 0,
       "saturacion": 100,
       "brillo": -82,
       "contraste": 100
     },
     "campos": {
-      "tono": 93,
+      "tono": 0,
       "saturacion": 100,
       "brillo": -82,
       "contraste": 100
     },
     "dinamicasEfecto": {
-      "tono": 93,
+      "tono": 0,
       "saturacion": 100,
       "brillo": -82,
       "contraste": 100,
       "grosor": 100
     },
     "dinamicasLeidas": {
-      "tono": 93,
+      "tono": 0,
       "saturacion": 100,
       "brillo": -82,
       "contraste": 100,
