@@ -84,13 +84,13 @@
     "relieve": true,
     "contadorTono": 180,
     "contadorInvertido": false,
-    "redondeo": 117,
-    "brillo": 32,
+    "redondeo": 141,
+    "brillo": 100,
     "dureza": 100,
     "sombra": 200,
     "volumen": 76,
     "tipoVolumen": 3,
-    "tipoBrillo": 2,
+    "tipoBrillo": 4,
     "puntoTamano": 37,
     "puntoAnclaje": 0,
     "puntoH": -31,
@@ -140,7 +140,8 @@
   },
   "acentos": {
     "seleccion": "#003EA1",
-    "activo": "#FFBB00"
+    "activo": "#FFBB00",
+    "candado": "#FFB300"
   },
   "partitura": {
     "pentagrama": "#052B00",
@@ -164,11 +165,11 @@
     "mezcladorVisible": true,
     "mezcladorEncogido": false,
     "barraEncogida": false,
-    "aparato": "tableta",
+    "aparato": "ordenador",
     "tamanos": {
       "barra": 1.0,
       "mezclador": 1.0,
-      "paleta": 0.826446280991735,
+      "paleta": 1.0,
       "partitura": 0.6
     }
   }
