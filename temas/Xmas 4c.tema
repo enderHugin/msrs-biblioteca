@@ -82,7 +82,7 @@
   },
   "forma": {
     "relieve": true,
-    "contadorTono": 180,
+    "contadorTono": 136,
     "contadorInvertido": false,
     "redondeo": 141,
     "brillo": 100,
@@ -103,8 +103,8 @@
     "texturaInvertida": false,
     "texturaZoom": 68,
     "texturaDegradado": {
-      "desde": "#AEC4FF",
-      "hasta": "#000000",
+      "desde": "#FFFFFF",
+      "hasta": "#760000",
       "direccion": 4
     }
   },
@@ -129,14 +129,32 @@
   },
   "fondoVentana": "#010F15",
   "papel": "#000000",
-  "texturaPapel": "ninguna",
+  "texturaPapel": "copos-sueltos",
   "texturaPapelCantidad": 8,
   "texturaPapelInvertida": false,
-  "texturaPapelZoom": 25,
+  "texturaPapelZoom": 65,
   "texturaPapelDegradado": {
     "desde": "#FFFFFF",
     "hasta": "#FFFFFF",
     "direccion": 0
+  },
+  "texturaFondo": "copos-muchos",
+  "texturaFondoCantidad": 3,
+  "texturaFondoInvertida": false,
+  "texturaFondoZoom": 100,
+  "texturaFondoDegradado": {
+    "desde": "#FFFFFF",
+    "hasta": "#FFFFFF",
+    "direccion": 0
+  },
+  "texturaMenu": "copos-estampado",
+  "texturaMenuCantidad": 34,
+  "texturaMenuInvertida": false,
+  "texturaMenuZoom": 105,
+  "texturaMenuDegradado": {
+    "desde": "#279C00",
+    "hasta": "#FFFFFF",
+    "direccion": 1
   },
   "acentos": {
     "seleccion": "#003EA1",
