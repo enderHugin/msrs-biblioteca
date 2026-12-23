@@ -90,7 +90,7 @@
     "sombra": 200,
     "volumen": 26,
     "tipoVolumen": 3,
-    "tipoBrillo": 3,
+    "tipoBrillo": 4,
     "puntoTamano": 37,
     "puntoAnclaje": 0,
     "puntoH": -31,
@@ -186,7 +186,7 @@
     "aparato": "ordenador",
     "tamanos": {
       "barra": 1.0,
-      "mezclador": 1.1,
+      "mezclador": 1.0,
       "paleta": 1.0,
       "partitura": 0.6
     }
