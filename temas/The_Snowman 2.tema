@@ -6,25 +6,25 @@
     "paletas": {
       "tono": 204,
       "saturacion": 50,
-      "brillo": 73,
+      "brillo": -11,
       "contraste": 100
     },
     "mezclador": {
       "tono": 204,
       "saturacion": 50,
-      "brillo": 73,
+      "brillo": -11,
       "contraste": 100
     },
     "menu": {
       "tono": 204,
       "saturacion": 50,
-      "brillo": 73,
+      "brillo": -11,
       "contraste": 100
     },
     "barra": {
       "tono": 204,
       "saturacion": 50,
-      "brillo": 73,
+      "brillo": -11,
       "contraste": 100
     },
     "regla": {
@@ -36,7 +36,7 @@
     "ventanas": {
       "tono": 204,
       "saturacion": 50,
-      "brillo": 73,
+      "brillo": -11,
       "contraste": 100
     },
     "campos": {
@@ -110,7 +110,7 @@
     }
   },
   "iconos": {
-    "estilo": "rellenos",
+    "estilo": "planos",
     "color": "#525252",
     "texto": false
   },
