@@ -6,26 +6,26 @@
     "paletas": {
       "tono": 190,
       "saturacion": 47,
-      "brillo": -80,
-      "contraste": 2
+      "brillo": -73,
+      "contraste": -25
     },
     "mezclador": {
       "tono": 190,
       "saturacion": 47,
-      "brillo": -80,
-      "contraste": 2
+      "brillo": -73,
+      "contraste": -25
     },
     "menu": {
       "tono": 190,
       "saturacion": 47,
-      "brillo": -80,
-      "contraste": 2
+      "brillo": -73,
+      "contraste": -25
     },
     "barra": {
       "tono": 190,
       "saturacion": 47,
-      "brillo": -80,
-      "contraste": 2
+      "brillo": -73,
+      "contraste": -25
     },
     "regla": {
       "tono": 37,
@@ -36,8 +36,8 @@
     "ventanas": {
       "tono": 190,
       "saturacion": 47,
-      "brillo": -80,
-      "contraste": 2
+      "brillo": -73,
+      "contraste": -25
     },
     "campos": {
       "tono": 0,
@@ -58,6 +58,13 @@
       "brillo": 0,
       "contraste": 0,
       "grosor": 100
+    },
+    "candado": {
+      "tono": 42,
+      "saturacion": 100,
+      "brillo": 0,
+      "contraste": 0,
+      "opacidad": 35
     }
   },
   "enlazadas": [
@@ -79,7 +86,7 @@
     "contadorTono": 134,
     "contadorInvertido": false,
     "redondeo": 69,
-    "brillo": 16,
+    "brillo": 15,
     "dureza": 100,
     "sombra": 200,
     "volumen": 49,
@@ -90,16 +97,16 @@
     "puntoH": -71,
     "puntoV": -66,
     "bordeGrosor": 170,
-    "bordeOpacidad": 29,
-    "bordeDegradado": 19,
+    "bordeOpacidad": 64,
+    "bordeDegradado": 100,
     "textura": "grano",
-    "texturaCantidad": 12,
+    "texturaCantidad": 24,
     "texturaInvertida": false,
     "texturaZoom": 100,
     "texturaDegradado": {
       "desde": "#FFFFFF",
-      "hasta": "#FFFFFF",
-      "direccion": 0
+      "hasta": "#000000",
+      "direccion": 4
     }
   },
   "iconos": {
@@ -133,7 +140,7 @@
   "acentos": {
     "seleccion": "#000080",
     "activo": "#00E0E8",
-    "candado": "#FFB300"
+    "candado": "#FFB200"
   },
   "partitura": {
     "pentagrama": "#505050",
@@ -151,8 +158,8 @@
     "tamanos": {
       "barra": 1.0,
       "mezclador": 1.0,
-      "paleta": 0.826446280991735,
-      "partitura": 0.6
+      "paleta": 1.0,
+      "partitura": 1.0
     }
   }
 }
