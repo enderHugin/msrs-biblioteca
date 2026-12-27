@@ -6,38 +6,65 @@
     "paletas": {
       "tono": 0,
       "saturacion": 0,
-      "brillo": -87,
+      "brillo": -73,
       "contraste": -6
     },
     "mezclador": {
-      "tono": 60,
+      "tono": 65,
       "saturacion": 60,
       "brillo": -87,
       "contraste": 19
     },
     "menu": {
-      "tono": 72,
-      "saturacion": 100,
+      "tono": 65,
+      "saturacion": 84,
       "brillo": -40,
       "contraste": 100
     },
     "barra": {
       "tono": 0,
       "saturacion": 0,
-      "brillo": -87,
+      "brillo": -73,
       "contraste": -6
     },
     "regla": {
-      "tono": 37,
-      "saturacion": 53,
+      "tono": 65,
+      "saturacion": 72,
       "brillo": 52,
       "contraste": 100
     },
     "ventanas": {
       "tono": 0,
       "saturacion": 0,
-      "brillo": -87,
+      "brillo": -73,
       "contraste": -6
+    },
+    "campos": {
+      "tono": 65,
+      "saturacion": 80,
+      "brillo": -26,
+      "contraste": -26
+    },
+    "dinamicasEfecto": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
+    },
+    "dinamicasLeidas": {
+      "tono": 0,
+      "saturacion": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "grosor": 100
+    },
+    "candado": {
+      "tono": 42,
+      "saturacion": 100,
+      "brillo": 0,
+      "contraste": 0,
+      "opacidad": 35
     }
   },
   "enlazadas": [
@@ -55,33 +82,33 @@
     "contadorTono": 82,
     "contadorInvertido": false,
     "redondeo": 69,
-    "brillo": 16,
-    "dureza": 100,
+    "brillo": 19,
+    "dureza": 0,
     "sombra": 200,
     "volumen": 49,
     "tipoVolumen": 3,
     "tipoBrillo": 2,
-    "puntoTamano": 192,
+    "puntoTamano": 162,
     "puntoAnclaje": 0,
     "puntoH": -71,
     "puntoV": -66,
     "bordeGrosor": 170,
-    "bordeOpacidad": 29,
-    "bordeDegradado": 19,
+    "bordeOpacidad": 44,
+    "bordeDegradado": 74,
     "textura": "grano",
-    "texturaCantidad": 68,
+    "texturaCantidad": 31,
     "texturaInvertida": false,
-    "texturaZoom": 118,
+    "texturaZoom": 61,
     "texturaDegradado": {
-      "desde": "#554FB8",
+      "desde": "#EFF5FF",
       "hasta": "#000000",
-      "direccion": 0
+      "direccion": 4
     }
   },
   "iconos": {
     "estilo": "pixel",
-    "color": "#90C92F",
-    "texto": true
+    "color": "#91B600",
+    "texto": false
   },
   "pistasConColor": {
     "mezclador": {
@@ -108,7 +135,8 @@
   },
   "acentos": {
     "seleccion": "#807F00",
-    "activo": "#4E8B00"
+    "activo": "#4E8B00",
+    "candado": "#FFB200"
   },
   "partitura": {
     "pentagrama": "#505050",
@@ -122,12 +150,12 @@
     "mezcladorVisible": true,
     "mezcladorEncogido": false,
     "barraEncogida": false,
-    "aparato": "ordenador",
+    "aparato": "tableta",
     "tamanos": {
       "barra": 1.0,
-      "mezclador": 1.0,
-      "paleta": 1.0,
-      "partitura": 0.726
+      "mezclador": 1.331,
+      "paleta": 0.826446280991735,
+      "partitura": 0.683013455365071
     }
   }
 }
